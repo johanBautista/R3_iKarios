@@ -4,7 +4,7 @@
   "version": "1.0",
   "description": "Visualización abstracta del tiempo y la productividad usando p5.js.",
   "author": "Johan S. Bautista",
-  
+
   "icons": {
     "16": "icons/icon-16.png",
     "48": "icons/icon-48.png",
@@ -20,14 +20,15 @@
     }
   },
 
-  "permissions": [
-    "storage"
-  ],
+  "permissions": ["storage"],
 
   "browser_specific_settings": {
     "gecko": {
-      "id": "jsbparra@gmail.com",
+      "id": "ikairos@johanbautista.dev",
       "strict_min_version": "109.0"
+    },
+    "data_collection_permissions": {
+      "is_required": false
     }
   }
 }
