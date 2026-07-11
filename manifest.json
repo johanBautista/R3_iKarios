@@ -27,7 +27,7 @@
       "id": "ikairos@johanbautista.dev",
       "strict_min_version": "109.0",
       "data_collection_permissions": {
-        "is_required": false
+        "required": false
       }
     }
   }
