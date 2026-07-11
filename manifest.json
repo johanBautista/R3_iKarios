@@ -25,10 +25,10 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "ikairos@johanbautista.dev",
-      "strict_min_version": "109.0"
-    },
-    "data_collection_permissions": {
-      "is_required": false
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "is_required": false
+      }
     }
   }
 }
